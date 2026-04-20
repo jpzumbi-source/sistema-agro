@@ -1,0 +1,4 @@
+{'fazenda': 'fazenda a', 'area': 20.0, 'esperada': 200.0, 'real': 15.0, 'tipo': 'manual', 'perda': 92.5, 'status': 'PREJUÍZO ALTO'}
+{'fazenda': 'a', 'area': 100.0, 'esperada': 1000.0, 'real': 500.0, 'tipo': 'manual', 'perda': 50.0, 'status': 'PREJUÍZO ALTO'}
+{'fazenda': 'b', 'area': 100.0, 'esperada': 1000.0, 'real': 900.0, 'tipo': 'mecanica', 'perda': 10.0, 'status': 'ATENÇÃO'}
+{'fazenda': 'c', 'area': 200.0, 'esperada': 2000.0, 'real': 2500.0, 'tipo': 'mecanica', 'perda': -25.0, 'status': 'OK'}
